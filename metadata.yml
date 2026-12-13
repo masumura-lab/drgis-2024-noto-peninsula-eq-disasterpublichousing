@@ -15,7 +15,7 @@ description:
 event: 2024-noto-peninsula-eq
 regions: [七尾市, 輪島市, 珠洲市, 羽咋市, 志賀町, 中能登町, 穴水町, 能登町, 内灘町]
 period: "2024-"
-version: 1.0.0
+version: 1.0.1
 release_date: "2026-12-13"
 
 creators:
