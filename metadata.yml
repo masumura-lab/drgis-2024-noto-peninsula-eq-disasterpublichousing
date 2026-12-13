@@ -17,6 +17,7 @@ regions: [七尾市, 輪島市, 珠洲市, 羽咋市, 志賀町, 中能登町, �
 period: "2024-"
 version: 1.0.1
 release_date: "2026-12-13"
+concept_doi: 10.5281/zenodo.25141438
 
 creators:
   - family_name: 益邑

@@ -41,6 +41,7 @@
 | 版 | 1.0.1 |
 | 作成者 | 益邑明伸（工学院大学）、前山倫子 |
 | ライセンス | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja) |
+| DOI | [10.5281/zenodo.25141438](https://doi.org/10.5281/zenodo.25141438) |
 
 ### ファイル
 
