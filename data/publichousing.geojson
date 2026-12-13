@@ -1,0 +1,2728 @@
+{
+ "type": "FeatureCollection",
+ "name": "publichousing_points",
+ "crs": {
+  "type": "name",
+  "properties": {
+   "name": "urn:ogc:def:crs:EPSG::6668"
+  }
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH001",
+    "district": "宅田地区",
+    "estate_name": null,
+    "municipality": "輪島市",
+    "plan_no": 1,
+    "planned_units": 157,
+    "building_type": "共同住宅",
+    "status": "施工中",
+    "completion_expected": "R9年度中（予定）",
+    "move_in_expected": "R10年度以降",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.387714/136.901676/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.9016756,
+     37.3877141
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH002",
+    "district": "町野広江地区",
+    "estate_name": null,
+    "municipality": "輪島市",
+    "plan_no": 15,
+    "planned_units": 60,
+    "building_type": "２戸１長屋",
+    "status": "施工中",
+    "completion_expected": "R9年度中（予定）",
+    "move_in_expected": "R10年度以降",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.427167/137.088546/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.0885459,
+     37.427167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH003",
+    "district": "浦上地区",
+    "estate_name": null,
+    "municipality": "輪島市",
+    "plan_no": 10,
+    "planned_units": 43,
+    "building_type": "長屋",
+    "status": "実施設計中",
+    "completion_expected": "R9年度中（予定）",
+    "move_in_expected": "R10年度以降",
+    "location_accuracy": "詳細な位置不明",
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.303219/136.797043/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.7970431,
+     37.3032189
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH004",
+    "district": "門前地区（日野尾周辺）",
+    "estate_name": null,
+    "municipality": "輪島市",
+    "plan_no": 9,
+    "planned_units": 70,
+    "building_type": "長屋",
+    "status": "実施設計中",
+    "completion_expected": "R9年度中（予定）",
+    "move_in_expected": "R10年度以降",
+    "location_accuracy": "詳細な位置不明",
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.288572/136.771921/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.7719212,
+     37.2885718
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH005",
+    "district": "馬緤町地区",
+    "estate_name": "馬緤町団地",
+    "municipality": "珠洲市",
+    "plan_no": 30,
+    "planned_units": 10,
+    "building_type": "戸建て",
+    "status": "施工中",
+    "completion_expected": "R9年3月",
+    "move_in_expected": "R9年度以降",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.505874/137.204236/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.2042356,
+     37.5058744
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH006",
+    "district": "飯田吾妻町地区",
+    "estate_name": "飯田町団地（吾妻町）",
+    "municipality": "珠洲市",
+    "plan_no": 8,
+    "planned_units": 21,
+    "building_type": "共同住宅",
+    "status": "設計完了",
+    "completion_expected": "R10年6月（予定）",
+    "move_in_expected": "R10年度以降",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.438091/137.268558/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.2685579,
+     37.4380905
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH007",
+    "district": "天坂及び五郎左エ門分地内",
+    "estate_name": "柳田第1団地",
+    "municipality": "能登町",
+    "plan_no": 5,
+    "planned_units": 46,
+    "building_type": "長屋",
+    "status": "実施設計中",
+    "completion_expected": "R10年3月（予定）",
+    "move_in_expected": "R10年4月",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.349126/137.093738/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.0937377,
+     37.3491265
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH008",
+    "district": "上野団地",
+    "estate_name": "キラリうわの",
+    "municipality": "穴水町",
+    "plan_no": 1,
+    "planned_units": 50,
+    "building_type": "共同住宅",
+    "status": "完成",
+    "completion_expected": "R8年9月",
+    "move_in_expected": "R8年10月以降",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.240977/136.897327/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.8973269,
+     37.2409768
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH009",
+    "district": "白山第2団地",
+    "estate_name": "白山第2団地",
+    "municipality": "穴水町",
+    "plan_no": 2,
+    "planned_units": 23,
+    "building_type": "共同住宅",
+    "status": "施工中",
+    "completion_expected": "R9年3月（予定）",
+    "move_in_expected": "R9年3月下旬頃",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.235815/136.902184/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.902184,
+     37.2358147
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH010",
+    "district": "白山第3団地",
+    "estate_name": "白山第3団地",
+    "municipality": "穴水町",
+    "plan_no": 3,
+    "planned_units": 26,
+    "building_type": "共同住宅",
+    "status": "施工中",
+    "completion_expected": "R9年3月（予定）",
+    "move_in_expected": "R9年3月下旬頃",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.235019/136.903384/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.9033842,
+     37.2350189
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH011",
+    "district": "兜団地",
+    "estate_name": "兜団地",
+    "municipality": "穴水町",
+    "plan_no": 4,
+    "planned_units": 8,
+    "building_type": "未定",
+    "status": "実施設計中",
+    "completion_expected": "R10年3月（予定）",
+    "move_in_expected": "調整中",
+    "location_accuracy": "詳細な位置不明",
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.198186/137.024421/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.0244212,
+     37.1981865
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH012",
+    "district": "稲荷団地",
+    "estate_name": "稲荷団地",
+    "municipality": "穴水町",
+    "plan_no": 5,
+    "planned_units": 45,
+    "building_type": "共同住宅",
+    "status": "基本・実施設計中",
+    "completion_expected": "R10年3月（予定）",
+    "move_in_expected": "R10年度以降",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.232406/136.904560/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.90456,
+     37.2324063
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH013",
+    "district": "駅西団地",
+    "estate_name": "駅西団地",
+    "municipality": "穴水町",
+    "plan_no": 6,
+    "planned_units": 58,
+    "building_type": "共同住宅",
+    "status": null,
+    "completion_expected": "未定",
+    "move_in_expected": "調整中",
+    "location_accuracy": "詳細な位置不明",
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.228425/136.901504/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.9015042,
+     37.2284246
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH014",
+    "district": "小丸山地区",
+    "estate_name": "市営小丸山団地",
+    "municipality": "七尾市",
+    "plan_no": 1,
+    "planned_units": 14,
+    "building_type": "共同住宅",
+    "status": "完成",
+    "completion_expected": "R8年6月30日",
+    "move_in_expected": "R8年8月",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.047614/136.952996/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.9529958,
+     37.0476138
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH015",
+    "district": "田鶴浜地区①（旧田鶴浜保育園）",
+    "estate_name": "田鶴浜第1団地",
+    "municipality": "七尾市",
+    "plan_no": 6,
+    "planned_units": 12,
+    "building_type": "長屋",
+    "status": "施工中",
+    "completion_expected": "R9年3月（予定）",
+    "move_in_expected": "R9年6月",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.064505/136.887161/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.8871613,
+     37.0645053
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH016",
+    "district": "中島地区①（旧中島中学校跡地）",
+    "estate_name": "中島第1団地",
+    "municipality": "七尾市",
+    "plan_no": 3,
+    "planned_units": 40,
+    "building_type": "長屋",
+    "status": "施工中",
+    "completion_expected": "R9年4月（予定）",
+    "move_in_expected": "R9年5月",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.122283/136.850930/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.8509298,
+     37.1222834
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH017",
+    "district": "中島地区②（中島コミセン熊木分館グラウンド）",
+    "estate_name": "市営上町住宅",
+    "municipality": "七尾市",
+    "plan_no": 4,
+    "planned_units": 12,
+    "building_type": "長屋",
+    "status": "施工中",
+    "completion_expected": "R9年2月（予定）",
+    "move_in_expected": "R9年3月",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.126343/136.843136/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.8431356,
+     37.126343
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH018",
+    "district": "能登島地区（定住促進住宅敷地横）",
+    "estate_name": "市営能登島団地",
+    "municipality": "七尾市",
+    "plan_no": 5,
+    "planned_units": 20,
+    "building_type": "共同住宅",
+    "status": "実施設計中",
+    "completion_expected": "R9年5月（予定）",
+    "move_in_expected": "R9年6月",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.121838/136.995748/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.9957476,
+     37.1218381
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH019",
+    "district": "志賀地区その１",
+    "estate_name": null,
+    "municipality": "志賀町",
+    "plan_no": 3,
+    "planned_units": 18,
+    "building_type": "共同住宅",
+    "status": "実施設計中",
+    "completion_expected": "R9年9月（予定）",
+    "move_in_expected": "R9年7月以降",
+    "location_accuracy": "詳細な位置不明",
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.001002/136.778981/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.7789811,
+     37.001002
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH020",
+    "district": "富来地区その２",
+    "estate_name": null,
+    "municipality": "志賀町",
+    "plan_no": 2,
+    "planned_units": 51,
+    "building_type": "共同住宅",
+    "status": "実施設計中",
+    "completion_expected": "R10年1月（予定）",
+    "move_in_expected": "R10年2月以降",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.143468/136.723918/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.7239177,
+     37.1434676
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH021",
+    "district": "能登部下(励志館跡)",
+    "estate_name": null,
+    "municipality": "中能登町",
+    "plan_no": 1,
+    "planned_units": 20,
+    "building_type": "戸建て",
+    "status": "施工中",
+    "completion_expected": "R8年11月20日",
+    "move_in_expected": "R9年12月以降",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/36.961709/136.867709/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.8677089,
+     36.9617086
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH022",
+    "district": "鶴多公営住宅",
+    "estate_name": "市営住宅つるた",
+    "municipality": "羽咋市",
+    "plan_no": 1,
+    "planned_units": 70,
+    "building_type": "共同住宅",
+    "status": "完成",
+    "completion_expected": "R8年9月",
+    "move_in_expected": "R8年10月以降",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/36.896983/136.791285/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.7912851,
+     36.8969825
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH023",
+    "district": "鶴ヶ丘地区",
+    "estate_name": null,
+    "municipality": "内灘町",
+    "plan_no": 1,
+    "planned_units": 60,
+    "building_type": "共同住宅",
+    "status": "施工中",
+    "completion_expected": "R9年秋（予定）",
+    "move_in_expected": "R9年12月以降",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/36.646611/136.637463/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.6374632,
+     36.6466112
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH024",
+    "district": "宮坂南地区",
+    "estate_name": null,
+    "municipality": "内灘町",
+    "plan_no": 2,
+    "planned_units": 15,
+    "building_type": "戸建て",
+    "status": "実施設計中",
+    "completion_expected": "R9年秋（予定）",
+    "move_in_expected": "R9年12月以降",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/36.665712/136.657588/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.6575878,
+     36.6657118
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH025",
+    "district": "建設仮設しろまる団地横",
+    "estate_name": "白丸団地",
+    "municipality": "能登町",
+    "plan_no": 10,
+    "planned_units": 16,
+    "building_type": "長屋",
+    "status": "実施設計中",
+    "completion_expected": "R10年3月（予定）",
+    "move_in_expected": "R9年度",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.326851/137.262007/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.2620067,
+     37.3268515
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH026",
+    "district": "鳳至地区",
+    "estate_name": null,
+    "municipality": "輪島市",
+    "plan_no": 2,
+    "planned_units": 91,
+    "building_type": "共同住宅",
+    "status": "実施設計中",
+    "completion_expected": "R10年度中（予定）",
+    "move_in_expected": "R10年度以降",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.395396/136.895229/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.8952287,
+     37.3953962
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH027",
+    "district": "旧しらさぎ保育園跡地",
+    "estate_name": "宇出津第1団地",
+    "municipality": "能登町",
+    "plan_no": 1,
+    "planned_units": 30,
+    "building_type": "共同住宅",
+    "status": "施工中",
+    "completion_expected": "R9年3月（予定）",
+    "move_in_expected": "R9年4月",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.309264/137.152907/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.1529069,
+     37.3092644
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH028",
+    "district": "漆原集会所前",
+    "estate_name": "宇出津第2団地",
+    "municipality": "能登町",
+    "plan_no": 2,
+    "planned_units": 26,
+    "building_type": "長屋",
+    "status": null,
+    "completion_expected": "未定",
+    "move_in_expected": "R9年度",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.304003/137.151547/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.1515474,
+     37.3040032
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH029",
+    "district": "旧サロニカ駐車場跡地",
+    "estate_name": "松波第1団地",
+    "municipality": "能登町",
+    "plan_no": 7,
+    "planned_units": 27,
+    "building_type": "共同住宅",
+    "status": "施工中",
+    "completion_expected": "R9年3月（予定）",
+    "move_in_expected": "R9年4月",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.352784/137.237508/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.2375081,
+     37.3527839
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH030",
+    "district": "鵜川支所裏",
+    "estate_name": "鵜川団地",
+    "municipality": "能登町",
+    "plan_no": 3,
+    "planned_units": 27,
+    "building_type": "長屋",
+    "status": null,
+    "completion_expected": "未定",
+    "move_in_expected": "R10年度～",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.253104/137.084383/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.0843826,
+     37.2531037
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH031",
+    "district": "田鶴浜地区②",
+    "estate_name": "田鶴浜第2団地",
+    "municipality": "七尾市",
+    "plan_no": 7,
+    "planned_units": 20,
+    "building_type": "共同住宅",
+    "status": "実施設計中",
+    "completion_expected": "R9年9月（予定）",
+    "move_in_expected": "R9年10月",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.063645/136.887312/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.8873116,
+     37.0636445
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH032",
+    "district": "田鶴浜地区③",
+    "estate_name": "田鶴浜第3団地",
+    "municipality": "七尾市",
+    "plan_no": 8,
+    "planned_units": 20,
+    "building_type": "共同住宅",
+    "status": "実施設計中",
+    "completion_expected": "R9年9月（予定）",
+    "move_in_expected": "R9年10月",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.063782/136.884941/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.8849415,
+     37.0637819
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH033",
+    "district": "袖ヶ江地区",
+    "estate_name": "袖ヶ江団地",
+    "municipality": "七尾市",
+    "plan_no": 14,
+    "planned_units": 23,
+    "building_type": "共同住宅",
+    "status": null,
+    "completion_expected": "R10年3月（予定）",
+    "move_in_expected": "R10年4月",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.047020/136.978487/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.978487,
+     37.0470197
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH034",
+    "district": "和倉・石崎地区①",
+    "estate_name": "石崎団地",
+    "municipality": "七尾市",
+    "plan_no": 9,
+    "planned_units": 50,
+    "building_type": "共同住宅",
+    "status": "実施設計中",
+    "completion_expected": "R10年1月（予定）",
+    "move_in_expected": "R10年2月",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.077910/136.925178/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.9251777,
+     37.0779098
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH035",
+    "district": "御祓地区",
+    "estate_name": "御祓団地",
+    "municipality": "七尾市",
+    "plan_no": 13,
+    "planned_units": 54,
+    "building_type": "共同住宅",
+    "status": null,
+    "completion_expected": "R10年6月（予定）",
+    "move_in_expected": "R10年7月",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.047995/136.964358/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.9643584,
+     37.0479946
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH036",
+    "district": "矢田郷地区",
+    "estate_name": "矢田郷団地",
+    "municipality": "七尾市",
+    "plan_no": 11,
+    "planned_units": 57,
+    "building_type": "共同住宅",
+    "status": "施工中",
+    "completion_expected": "R10年2月（予定）",
+    "move_in_expected": "R9年11月",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.037039/136.958878/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.9588779,
+     37.0370388
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH037",
+    "district": "東湊地区",
+    "estate_name": "東湊団地",
+    "municipality": "七尾市",
+    "plan_no": 12,
+    "planned_units": 20,
+    "building_type": "共同住宅",
+    "status": "施工中",
+    "completion_expected": "R9年7月（予定）",
+    "move_in_expected": "R9年8月",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.045516/136.984380/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.98438,
+     37.0455163
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH038",
+    "district": "西湊地区",
+    "estate_name": "西湊団地",
+    "municipality": "七尾市",
+    "plan_no": 2,
+    "planned_units": 29,
+    "building_type": "共同住宅",
+    "status": "実施設計中",
+    "completion_expected": "R9年12月（予定）",
+    "move_in_expected": "R10年1月",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.048167/136.946623/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.9466235,
+     37.0481674
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH039",
+    "district": "宝立柏原地区",
+    "estate_name": "宝立町柏原団地",
+    "municipality": "珠洲市",
+    "plan_no": 1,
+    "planned_units": 17,
+    "building_type": "長屋",
+    "status": "実施設計中",
+    "completion_expected": "R9年度中（予定）",
+    "move_in_expected": "R10年度以降",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.399687/137.229477/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.2294773,
+     37.3996868
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH041",
+    "district": "三崎雲津地区",
+    "estate_name": "三崎町雲津団地",
+    "municipality": "珠洲市",
+    "plan_no": 25,
+    "planned_units": 10,
+    "building_type": "長屋",
+    "status": null,
+    "completion_expected": "R10年度（予定）",
+    "move_in_expected": "R10年度以降",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.442790/137.344614/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.3446135,
+     37.4427899
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH042",
+    "district": "高屋町地区",
+    "estate_name": "高屋町団地",
+    "municipality": "珠洲市",
+    "plan_no": 31,
+    "planned_units": 10,
+    "building_type": "戸建て",
+    "status": "実施設計中",
+    "completion_expected": "R9年度（予定）",
+    "move_in_expected": "R10年度以降",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.520078/137.236972/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.2369721,
+     37.5200777
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH043",
+    "district": "狼煙町地区",
+    "estate_name": "狼煙町団地",
+    "municipality": "珠洲市",
+    "plan_no": 28,
+    "planned_units": 10,
+    "building_type": "戸建て",
+    "status": null,
+    "completion_expected": "R10年度（予定）",
+    "move_in_expected": "調整中",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.524370/137.325191/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.3251907,
+     37.5243701
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH044",
+    "district": "上戸北方地区",
+    "estate_name": "上戸町北方団地",
+    "municipality": "珠洲市",
+    "plan_no": 6,
+    "planned_units": 16,
+    "building_type": "長屋",
+    "status": "実施設計中",
+    "completion_expected": "R9年度中（予定）",
+    "move_in_expected": "R10年度以降",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.434134/137.255435/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.255435,
+     37.4341336
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH045",
+    "district": "蛸島東脇地区",
+    "estate_name": "蛸島町団地（東脇）",
+    "municipality": "珠洲市",
+    "plan_no": 20,
+    "planned_units": 25,
+    "building_type": "長屋",
+    "status": null,
+    "completion_expected": "R10年度（予定）",
+    "move_in_expected": "R10年度以降",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.441127/137.318335/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.318335,
+     37.4411265
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH046",
+    "district": "若山火宮地区",
+    "estate_name": "若山町火宮団地",
+    "municipality": "珠洲市",
+    "plan_no": 12,
+    "planned_units": 16,
+    "building_type": "長屋",
+    "status": "実施設計中",
+    "completion_expected": "R9年度（予定）",
+    "move_in_expected": "R10年度以降",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.458897/137.236738/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.2367379,
+     37.4588968
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH047",
+    "district": "飯田鍛冶町地区",
+    "estate_name": "飯田町団地（鍛冶町）",
+    "municipality": "珠洲市",
+    "plan_no": 9,
+    "planned_units": 30,
+    "building_type": "長屋",
+    "status": null,
+    "completion_expected": "R10年度（予定）",
+    "move_in_expected": "R10年度以降",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.437871/137.263960/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.2639597,
+     37.4378713
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH048",
+    "district": "野々江西中町地区",
+    "estate_name": "野々江町団地（西中町）",
+    "municipality": "珠洲市",
+    "plan_no": 14,
+    "planned_units": 50,
+    "building_type": "共同住宅",
+    "status": null,
+    "completion_expected": "R10年度（予定）",
+    "move_in_expected": "R10年度以降",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.441396/137.277773/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.2777728,
+     37.4413958
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH049",
+    "district": "旧シメノドラッグ跡地",
+    "estate_name": "松波第2団地",
+    "municipality": "能登町",
+    "plan_no": 8,
+    "planned_units": 24,
+    "building_type": "長屋",
+    "status": "実施設計中",
+    "completion_expected": "R10年3月",
+    "move_in_expected": "R9年度",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.352286/137.244324/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.2443242,
+     37.3522862
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH050",
+    "district": "和倉・石崎地区②",
+    "estate_name": "香島団地",
+    "municipality": "七尾市",
+    "plan_no": 10,
+    "planned_units": 15,
+    "building_type": "共同住宅",
+    "status": "実施設計中",
+    "completion_expected": "R9年9月（予定）",
+    "move_in_expected": "R9年10月",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.080809/136.923443/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.9234427,
+     37.0808093
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH051",
+    "district": "宮坂北地区",
+    "estate_name": null,
+    "municipality": "内灘町",
+    "plan_no": 3,
+    "planned_units": 5,
+    "building_type": "戸建て",
+    "status": "実施設計中",
+    "completion_expected": "R9年秋（予定）",
+    "move_in_expected": "R9年12月以降",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/36.672645/136.661969/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.6619689,
+     36.6726453
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH052",
+    "district": "西荒屋南地区",
+    "estate_name": null,
+    "municipality": "内灘町",
+    "plan_no": 4,
+    "planned_units": 15,
+    "building_type": "戸建て",
+    "status": "実施設計中",
+    "completion_expected": "R9年秋（予定）",
+    "move_in_expected": "R9年12月以降",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/36.677350/136.666739/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.6667388,
+     36.6773497
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH053",
+    "district": "西荒屋北地区",
+    "estate_name": null,
+    "municipality": "内灘町",
+    "plan_no": 5,
+    "planned_units": 17,
+    "building_type": "戸建て",
+    "status": "実施設計中",
+    "completion_expected": "R9年秋（予定）",
+    "move_in_expected": "R9年12月以降",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/36.685851/136.672906/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.6729064,
+     36.6858513
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH054",
+    "district": "室地区",
+    "estate_name": null,
+    "municipality": "内灘町",
+    "plan_no": 6,
+    "planned_units": 18,
+    "building_type": "戸建て",
+    "status": "実施設計中",
+    "completion_expected": "R9年秋（予定）",
+    "move_in_expected": "R9年11~12月",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/36.691500/136.676891/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.6768905,
+     36.6915001
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH055",
+    "district": "宝立春日野地区",
+    "estate_name": "宝立町春日野団地",
+    "municipality": "珠洲市",
+    "plan_no": 2,
+    "planned_units": 25,
+    "building_type": "共同住宅",
+    "status": "実施設計中",
+    "completion_expected": "R9年度中（予定）",
+    "move_in_expected": "R10年度以降",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.409644/137.242301/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.2423006,
+     37.4096444
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH056",
+    "district": "宝立鵜飼地区",
+    "estate_name": "宝立町鵜飼団地",
+    "municipality": "珠洲市",
+    "plan_no": 3,
+    "planned_units": 60,
+    "building_type": "共同住宅",
+    "status": null,
+    "completion_expected": "R10年度中（予定）",
+    "move_in_expected": "R10年度以降",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.401290/137.240015/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.2400152,
+     37.4012901
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH057",
+    "district": "宝立町南黒丸地区",
+    "estate_name": "宝立町南黒丸団地",
+    "municipality": "珠洲市",
+    "plan_no": 4,
+    "planned_units": 15,
+    "building_type": "共同住宅",
+    "status": null,
+    "completion_expected": "R10年度中（予定）",
+    "move_in_expected": "調整中",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.391818/137.237277/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.2372774,
+     37.3918179
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH058",
+    "district": "飯田栄町地区",
+    "estate_name": "飯田町団地（栄町）",
+    "municipality": "珠洲市",
+    "plan_no": 10,
+    "planned_units": 60,
+    "building_type": "共同住宅",
+    "status": null,
+    "completion_expected": "R11年度（予定）",
+    "move_in_expected": "調整中",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.444506/137.265956/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.2659564,
+     37.4445061
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH059",
+    "district": "野々江町東中町地区",
+    "estate_name": "野々江町団地（天神町）",
+    "municipality": "珠洲市",
+    "plan_no": 15,
+    "planned_units": 50,
+    "building_type": "共同住宅",
+    "status": null,
+    "completion_expected": "R10年度（予定）",
+    "move_in_expected": "R10年度以降",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.443501/137.280270/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.2802702,
+     37.4435009
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH060",
+    "district": "正院神明町地区",
+    "estate_name": "正院町正院団地（神明町）",
+    "municipality": "珠洲市",
+    "plan_no": 16,
+    "planned_units": 40,
+    "building_type": "共同住宅",
+    "status": null,
+    "completion_expected": "R10年度（予定）",
+    "move_in_expected": "R10年度以降",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.443804/137.289427/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.2894273,
+     37.4438043
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH061",
+    "district": "正院飯塚地区",
+    "estate_name": "正院町飯塚団地",
+    "municipality": "珠洲市",
+    "plan_no": 19,
+    "planned_units": 10,
+    "building_type": "長屋",
+    "status": "実施設計中",
+    "completion_expected": "R9年度（予定）",
+    "move_in_expected": "R10年度以降",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.460371/137.286606/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.2866061,
+     37.4603708
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH062",
+    "district": "蛸島貝蔵地区",
+    "estate_name": "蛸島町団地（貝藏）",
+    "municipality": "珠洲市",
+    "plan_no": 21,
+    "planned_units": 35,
+    "building_type": "共同住宅",
+    "status": null,
+    "completion_expected": "R10年度（予定）",
+    "move_in_expected": "R10年度以降",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.441890/137.310894/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.3108937,
+     37.4418902
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH063",
+    "district": "三崎宇治地区",
+    "estate_name": "三崎町宇治団地",
+    "municipality": "珠洲市",
+    "plan_no": 26,
+    "planned_units": 21,
+    "building_type": "共同住宅",
+    "status": "実施設計中",
+    "completion_expected": "R9年度（予定）",
+    "move_in_expected": "R10年度以降",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.471668/137.343615/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.3436155,
+     37.4716679
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH064",
+    "district": "三崎寺家地区",
+    "estate_name": "三崎町寺家団地",
+    "municipality": "珠洲市",
+    "plan_no": 27,
+    "planned_units": 10,
+    "building_type": "長屋",
+    "status": null,
+    "completion_expected": "R10年度（予定）",
+    "move_in_expected": "調整中",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.490883/137.340864/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.3408643,
+     37.490883
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH066",
+    "district": "折戸町地区",
+    "estate_name": "折戸町団地",
+    "municipality": "珠洲市",
+    "plan_no": 29,
+    "planned_units": 10,
+    "building_type": "戸建て",
+    "status": "設計完了",
+    "completion_expected": "R9年度（予定）",
+    "move_in_expected": "R10年度以降",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.525871/137.284730/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.2847296,
+     37.5258708
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH067",
+    "district": "大谷町地区",
+    "estate_name": "大谷町団地",
+    "municipality": "珠洲市",
+    "plan_no": 32,
+    "planned_units": 40,
+    "building_type": "長屋",
+    "status": "実施設計中",
+    "completion_expected": "R9年度（予定）",
+    "move_in_expected": "R10年度以降",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.500331/137.175940/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.1759403,
+     37.5003311
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH069",
+    "district": "富来地区その１",
+    "estate_name": null,
+    "municipality": "志賀町",
+    "plan_no": 1,
+    "planned_units": 63,
+    "building_type": "共同住宅",
+    "status": "施工中",
+    "completion_expected": "R9年9月（予定）",
+    "move_in_expected": "R9年10月以降",
+    "location_accuracy": "詳細な位置不明",
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.143888/136.723541/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.7235407,
+     37.143888
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH070",
+    "district": "志賀地域その２",
+    "estate_name": null,
+    "municipality": "志賀町",
+    "plan_no": 4,
+    "planned_units": 51,
+    "building_type": "共同住宅",
+    "status": "実施設計中",
+    "completion_expected": "R10年3月（予定）",
+    "move_in_expected": "R10年3月以降",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.001265/136.779726/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.7797262,
+     37.0012646
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH071",
+    "district": "河井地区（本町周辺）",
+    "estate_name": null,
+    "municipality": "輪島市",
+    "plan_no": 3,
+    "planned_units": 54,
+    "building_type": "長屋",
+    "status": "実施設計中",
+    "completion_expected": "R10年度中（予定）",
+    "move_in_expected": "R10年度以降",
+    "location_accuracy": "詳細な位置不明",
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.396805/136.901814/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.9018139,
+     37.3968049
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH072",
+    "district": "仁岸地区",
+    "estate_name": null,
+    "municipality": "輪島市",
+    "plan_no": 11,
+    "planned_units": 15,
+    "building_type": "長屋",
+    "status": "実施設計中",
+    "completion_expected": "R9年度中（予定）",
+    "move_in_expected": "R10年度以降",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.231194/136.708676/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.7086764,
+     37.2311943
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH075",
+    "district": "旧瑞穂小中学校跡地",
+    "estate_name": "瑞穂団地",
+    "municipality": "能登町",
+    "plan_no": 4,
+    "planned_units": 9,
+    "building_type": "長屋",
+    "status": "実施設計中",
+    "completion_expected": "R9年9月（予定）",
+    "move_in_expected": "R9年度",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.280905/137.041219/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.0412187,
+     37.2809051
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH076",
+    "district": "建設仮設やなぎだ第1団地",
+    "estate_name": "柳田第2団地",
+    "municipality": "能登町",
+    "plan_no": 6,
+    "planned_units": 19,
+    "building_type": "長屋",
+    "status": null,
+    "completion_expected": "未定",
+    "move_in_expected": "R11年度",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.367516/137.094275/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.094275,
+     37.3675157
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH077",
+    "district": "建設仮設まつなみ第2団地",
+    "estate_name": "松波第3団地",
+    "municipality": "能登町",
+    "plan_no": 9,
+    "planned_units": 11,
+    "building_type": "長屋",
+    "status": null,
+    "completion_expected": "未定",
+    "move_in_expected": "R11年度",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.357159/137.241748/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.2417484,
+     37.3571593
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH078",
+    "district": "旧マルゲンセンター跡地",
+    "estate_name": "小木第1団地",
+    "municipality": "能登町",
+    "plan_no": 11,
+    "planned_units": 11,
+    "building_type": "長屋",
+    "status": "実施設計中",
+    "completion_expected": "R10年3月（予定）",
+    "move_in_expected": "R9年度",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.299292/137.227001/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.2270011,
+     37.2992916
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH079",
+    "district": "住吉団地",
+    "estate_name": "住吉団地",
+    "municipality": "穴水町",
+    "plan_no": 7,
+    "planned_units": 10,
+    "building_type": "未定",
+    "status": null,
+    "completion_expected": "未定",
+    "move_in_expected": "調整中",
+    "location_accuracy": "詳細な位置不明",
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.234676/136.946089/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.9460887,
+     37.2346757
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH080",
+    "district": "諸橋団地",
+    "estate_name": "諸橋団地",
+    "municipality": "穴水町",
+    "plan_no": 8,
+    "planned_units": 4,
+    "building_type": "未定",
+    "status": null,
+    "completion_expected": "未定",
+    "move_in_expected": "調整中",
+    "location_accuracy": "詳細な位置不明",
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.224462/137.065051/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.0650507,
+     37.2244624
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH081",
+    "district": "志ケ浦団地",
+    "estate_name": "志ケ浦団地",
+    "municipality": "穴水町",
+    "plan_no": 9,
+    "planned_units": 8,
+    "building_type": "未定",
+    "status": "実施設計中",
+    "completion_expected": "R10年3月（予定）",
+    "move_in_expected": "調整中",
+    "location_accuracy": "詳細な位置不明",
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.205949/136.908349/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.9083489,
+     37.2059487
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH082",
+    "district": "新町地内",
+    "estate_name": "小木第2団地",
+    "municipality": "能登町",
+    "plan_no": 12,
+    "planned_units": 11,
+    "building_type": "長屋",
+    "status": null,
+    "completion_expected": "未定",
+    "move_in_expected": "R10年度以降",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.299164/137.229192/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.2291923,
+     37.2991639
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH083",
+    "district": "宝立町金峰寺地区",
+    "estate_name": "宝立町金峰寺団地",
+    "municipality": "珠洲市",
+    "plan_no": 5,
+    "planned_units": 35,
+    "building_type": "共同住宅",
+    "status": null,
+    "completion_expected": "R10年度中（予定）",
+    "move_in_expected": "調整中",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.402246/137.236015/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.2360148,
+     37.4022463
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH084",
+    "district": "上戸町寺社地区",
+    "estate_name": "上戸町寺社団地",
+    "municipality": "珠洲市",
+    "plan_no": 7,
+    "planned_units": 10,
+    "building_type": "長屋",
+    "status": null,
+    "completion_expected": "R10年度（予定）",
+    "move_in_expected": "調整中",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.427643/137.252394/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.2523939,
+     37.4276432
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH086",
+    "district": "飯田町今町地区",
+    "estate_name": "飯田町団地（今町）",
+    "municipality": "珠洲市",
+    "plan_no": 11,
+    "planned_units": 10,
+    "building_type": "長屋",
+    "status": null,
+    "completion_expected": "R11年度（予定）",
+    "move_in_expected": "調整中",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.436082/137.264526/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.2645261,
+     37.4360816
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH087",
+    "district": "若山町中田地区",
+    "estate_name": "若山町中田団地",
+    "municipality": "珠洲市",
+    "plan_no": 13,
+    "planned_units": 10,
+    "building_type": "長屋",
+    "status": null,
+    "completion_expected": "R10年度（予定）",
+    "move_in_expected": "調整中",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.454063/137.236400/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.2364001,
+     37.4540632
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH090",
+    "district": "正院町正院地区",
+    "estate_name": "正院町正院団地（大町）",
+    "municipality": "珠洲市",
+    "plan_no": 17,
+    "planned_units": 15,
+    "building_type": "共同住宅",
+    "status": null,
+    "completion_expected": "R10年度（予定）",
+    "move_in_expected": "調整中",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.443952/137.292253/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.2922533,
+     37.4439521
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH092",
+    "district": "正院町小路地区",
+    "estate_name": "正院町小路団地",
+    "municipality": "珠洲市",
+    "plan_no": 18,
+    "planned_units": 25,
+    "building_type": "長屋",
+    "status": null,
+    "completion_expected": "R10年度（予定）",
+    "move_in_expected": "調整中",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.447799/137.289762/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.289762,
+     37.4477992
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH093",
+    "district": "蛸島町地区",
+    "estate_name": "蛸島町団地（新町）",
+    "municipality": "珠洲市",
+    "plan_no": 22,
+    "planned_units": 10,
+    "building_type": "長屋",
+    "status": null,
+    "completion_expected": "R10年度（予定）",
+    "move_in_expected": "調整中",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.439481/137.314779/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.3147794,
+     37.4394814
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH094",
+    "district": "蛸島町地区",
+    "estate_name": "蛸島町団地（島ノ地）",
+    "municipality": "珠洲市",
+    "plan_no": 23,
+    "planned_units": 10,
+    "building_type": "共同住宅",
+    "status": null,
+    "completion_expected": "R10年度（予定）",
+    "move_in_expected": "調整中",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.442152/137.313618/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.3136176,
+     37.4421519
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH095",
+    "district": "蛸島町地区",
+    "estate_name": "蛸島町団地（栄町）",
+    "municipality": "珠洲市",
+    "plan_no": 24,
+    "planned_units": 10,
+    "building_type": "長屋",
+    "status": null,
+    "completion_expected": "R10年度（予定）",
+    "move_in_expected": "調整中",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.441155/137.322935/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.3229348,
+     37.4411546
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH098",
+    "district": "仁江町地区",
+    "estate_name": "仁江町団地",
+    "municipality": "珠洲市",
+    "plan_no": 33,
+    "planned_units": 10,
+    "building_type": "戸建て",
+    "status": "実施設計中",
+    "completion_expected": "R9年度（予定）",
+    "move_in_expected": "R10年度以降",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.483921/137.107806/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.1078056,
+     37.4839205
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH100",
+    "district": "鳳至地区２",
+    "estate_name": "鳳至町第1団地",
+    "municipality": "輪島市",
+    "plan_no": 4,
+    "planned_units": 37,
+    "building_type": "木造転用",
+    "status": "基本・実施設計中",
+    "completion_expected": "R10年度中（予定）",
+    "move_in_expected": "R10年度以降",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.396279/136.895308/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.8953083,
+     37.3962794
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH101",
+    "district": "河原田地区",
+    "estate_name": "山岸第2団地",
+    "municipality": "輪島市",
+    "plan_no": 5,
+    "planned_units": 103,
+    "building_type": "木造転用",
+    "status": "実施設計中",
+    "completion_expected": "R9年度中（予定）",
+    "move_in_expected": "R10年度以降",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.382990/136.905351/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.9053512,
+     37.3829902
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH102",
+    "district": "大屋地区",
+    "estate_name": "稲屋町第2団地",
+    "municipality": "輪島市",
+    "plan_no": 6,
+    "planned_units": 37,
+    "building_type": "木造転用",
+    "status": "実施設計中",
+    "completion_expected": "R9年度中（予定）",
+    "move_in_expected": "R10年度以降",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.377732/136.884389/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.8843893,
+     37.3777319
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH103",
+    "district": "三井地区",
+    "estate_name": "三井町第1団地",
+    "municipality": "輪島市",
+    "plan_no": 7,
+    "planned_units": 27,
+    "building_type": "木造転用",
+    "status": "基本・実施設計中",
+    "completion_expected": "R9年度中（予定）",
+    "move_in_expected": "R10年度以降",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.314883/136.901121/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.9011209,
+     37.3148833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH104",
+    "district": "宅田地区２",
+    "estate_name": null,
+    "municipality": "輪島市",
+    "plan_no": 8,
+    "planned_units": 101,
+    "building_type": "共同住宅",
+    "status": "基本・実施設計中",
+    "completion_expected": "未定",
+    "move_in_expected": "調整中",
+    "location_accuracy": "詳細な位置不明",
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.388214/136.901222/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.9012218,
+     37.3882139
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH105",
+    "district": "七浦地区",
+    "estate_name": "七浦第1団地",
+    "municipality": "輪島市",
+    "plan_no": 12,
+    "planned_units": 18,
+    "building_type": "木造転用",
+    "status": "実施設計中",
+    "completion_expected": "R9年度中（予定）",
+    "move_in_expected": "R10年度以降",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.342678/136.749728/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.7497284,
+     37.3426777
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH106",
+    "district": "本郷地区",
+    "estate_name": "本郷第1団地",
+    "municipality": "輪島市",
+    "plan_no": 13,
+    "planned_units": 20,
+    "building_type": "木造転用",
+    "status": "基本・実施設計中",
+    "completion_expected": "R9年度中（予定）",
+    "move_in_expected": "R10年度以降",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.282939/136.828454/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.8284541,
+     37.2829392
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH107",
+    "district": "道下地区",
+    "estate_name": "道下第2団地",
+    "municipality": "輪島市",
+    "plan_no": 14,
+    "planned_units": 36,
+    "building_type": "木造転用",
+    "status": "基本・実施設計中",
+    "completion_expected": "R9年度中（予定）",
+    "move_in_expected": "R10年度以降",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.285390/136.740848/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     136.7408485,
+     37.2853902
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH108",
+    "district": "町野地区２",
+    "estate_name": "町野第2団地",
+    "municipality": "輪島市",
+    "plan_no": 16,
+    "planned_units": 66,
+    "building_type": "木造転用",
+    "status": "実施設計中",
+    "completion_expected": "R9年度中（予定）",
+    "move_in_expected": "R10年度以降",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.439584/137.077692/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.077692,
+     37.4395841
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "housing_id": "PH109",
+    "district": "南志見地区",
+    "estate_name": "黒町第2団地",
+    "municipality": "輪島市",
+    "plan_no": 17,
+    "planned_units": 45,
+    "building_type": "木造転用",
+    "status": "実施設計中",
+    "completion_expected": "R9年度中（予定）",
+    "move_in_expected": "R10年度以降",
+    "location_accuracy": null,
+    "event": "2024-noto-peninsula-eq",
+    "disaster_name": "令和6年能登半島地震",
+    "prefecture": "石川県",
+    "as_of": "2026-10-31",
+    "map_url": "https://maps.gsi.go.jp/#17/37.429998/137.035245/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     137.0352445,
+     37.4299981
+    ]
+   }
+  }
+ ]
+}

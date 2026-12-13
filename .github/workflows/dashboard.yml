@@ -1,0 +1,72 @@
+# ダッシュボード（index.html・assets・data）を、災害復興GISデータアーカイブのサーバ（さくら）へ転送する。
+# main への push（更新 PR のマージ）、毎日1回、手動実行で動く。GitHub Pages はそのまま残る。
+#
+# 必要な設定（Organization または このリポジトリの Settings → Secrets and variables → Actions）
+#   Secrets   : SAKURA_SSH_KEY（秘密鍵）、SAKURA_KNOWN_HOSTS（ssh-keyscan の結果）
+#   Variables : SAKURA_HOST、SAKURA_USER、DASHBOARD_DEPLOY_DIR（例 www/lab/dr_gis/dashboards/2024noto-publichousing）
+# どれかが未設定なら転送せずに終わる。
+name: dashboard
+
+on:
+  push:
+    branches: [main]
+    paths: [index.html, "assets/**", "data/**", scripts/archive_chrome.py, .github/workflows/dashboard.yml]
+  workflow_dispatch:
+  # サイトのヘッダー（ナビ）の変更を取り込むため、毎日1回も転送する（3:00 JST、変更がなければ何も変わらない）
+  schedule:
+    - cron: "0 18 * * *"
+
+concurrency:
+  group: dashboard-deploy-2024noto-publichousing
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    env:
+      HAS_KEY: ${{ secrets.SAKURA_SSH_KEY != '' && secrets.SAKURA_KNOWN_HOSTS != '' }}
+      HOST: ${{ vars.SAKURA_HOST }}
+      USER_NAME: ${{ vars.SAKURA_USER }}
+      DEST: ${{ vars.DASHBOARD_DEPLOY_DIR }}
+    steps:
+      - name: 設定の確認
+        id: check
+        run: |
+          if [ "$HAS_KEY" != "true" ] || [ -z "$HOST" ] || [ -z "$USER_NAME" ] || [ -z "$DEST" ]; then
+            echo "::notice::転送先の設定がないため、転送しません（SAKURA_SSH_KEY / SAKURA_KNOWN_HOSTS / SAKURA_HOST / SAKURA_USER / DASHBOARD_DEPLOY_DIR）"
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          fi
+          case "$DEST" in *dashboards/*) ;; "") ;; *) echo "::error::DASHBOARD_DEPLOY_DIR は dashboards/ 以下を指定してください"; exit 1;; esac
+      - uses: actions/checkout@v4
+        if: steps.check.outputs.skip != 'true'
+      - name: 転送するファイルをまとめる
+        if: steps.check.outputs.skip != 'true'
+        run: |
+          mkdir -p out
+          cp -r index.html assets out/
+          mkdir -p out/data && cp data/*.geojson data/*.csv out/data/
+          # アーカイブサイトの1ページとして、サイトのヘッダー・フッター・ファビコンを付ける
+          # ナビはサイトの dashboards.html から読み取る（DASHBOARD_SITE_URL がなければ転送先から推定）
+          SITE_URL="${{ vars.DASHBOARD_SITE_URL }}"
+          if [ -z "$SITE_URL" ]; then
+            SITE_URL="https://masumura-lab.jp/$(echo "$DEST" | sed -E 's#^(~/)?www/lab/##; s#/dashboards/.*##')/"
+          fi
+          echo "サイト: $SITE_URL"
+          python3 scripts/archive_chrome.py out/index.html "$SITE_URL"
+          ls -R out | head -50
+      - name: SSH の準備
+        if: steps.check.outputs.skip != 'true'
+        env:
+          KEY: ${{ secrets.SAKURA_SSH_KEY }}
+          KNOWN: ${{ secrets.SAKURA_KNOWN_HOSTS }}
+        run: |
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "$KEY" > ~/.ssh/id_deploy && chmod 600 ~/.ssh/id_deploy
+          printf '%s\n' "$KNOWN" > ~/.ssh/known_hosts
+      - name: rsync で転送
+        if: steps.check.outputs.skip != 'true'
+        run: |
+          ssh -i ~/.ssh/id_deploy "$USER_NAME@$HOST" "mkdir -p '$DEST'"
+          rsync -rlptvz --checksum --delete -e "ssh -i ~/.ssh/id_deploy" out/ "$USER_NAME@$HOST:$DEST/"

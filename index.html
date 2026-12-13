@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="令和6年能登半島地震で石川県内の市町が整備する災害公営住宅（復興公営住宅）の整備予定地区を、地図、地区一覧、市町別集計で掲載。">
+  <title>令和6年能登半島地震 災害公営住宅 ダッシュボード</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="anonymous">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;display=swap">
+  <link rel="stylesheet" href="assets/site.css?v=1">
+  <script defer src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous"></script>
+  <script defer src="assets/site.js?v=1"></script>
+</head>
+<body>
+  <a class="skip" href="#main">本文へ移動</a>
+  <main id="main">
+    <section class="hero" aria-labelledby="title">
+      <div class="wrap hero-inner">
+        <div>
+          <p class="eyebrow">令和6年能登半島地震（2024年）</p>
+          <h1 id="title">令和6年能登半島地震 災害公営住宅 ダッシュボード</h1>
+          <p class="hero-copy">住まいを失った被災者のために石川県内の市町が整備する災害公営住宅（復興公営住宅）の整備予定地区を、石川県の工程表と市町のウェブサイトの情報をもとに地図と一覧にまとめました。</p>
+          <div class="metadata">
+            <p>作成：益邑明伸（工学院大学）・前山倫子</p>
+            <p id="as-of" class="as-of"></p>
+          </div>
+        </div>
+        <dl class="key-figures" aria-label="掲載合計">
+          <div><dt>地区数</dt><dd id="district-total">—</dd></div>
+          <div><dt>計画戸数</dt><dd id="unit-total">—</dd></div>
+          <div><dt>うち完成</dt><dd id="done-total">—</dd></div>
+        </dl>
+      </div>
+    </section>
+    <div class="wrap content">
+      <section id="downloads" aria-labelledby="downloads-title">
+        <h2 id="downloads-title">データのダウンロード</h2>
+        <a class="download-link" href="https://masumura-lab.jp/dr_gis/datasets/drgis-2024-noto-peninsula-eq-disasterpublichousing.html">CSV・GeoJSON・GeoPackageを入手する</a>
+      </section>
+
+      <section id="map-section" aria-labelledby="map-title">
+        <h2 id="map-title">地図・地区一覧</h2>
+        <form class="filters" id="filters" role="search" aria-label="地区の絞り込み">
+          <label>市町<select id="municipality" disabled><option value="">すべての市町</option></select></label>
+          <label>進捗状況<select id="status" disabled><option value="">すべて</option></select></label>
+          <label>建て方<select id="building-type" disabled><option value="">すべて</option></select></label>
+          <label>地区名・団地名・備考<input id="query" type="search" placeholder="例　宅田、団地" disabled></label>
+          <button type="reset" class="secondary">絞り込みを解除</button>
+        </form>
+        <p id="result-count" class="result-count" role="status">地区データを読み込み中です。</p>
+        <div id="map" role="region" aria-label="整備予定地区の位置を示す地図" hidden></div>
+        <p id="map-error" class="notice" hidden>地図を表示できませんでした。地区一覧の「地理院地図」から各地点を確認できます。</p>
+        <p class="map-note"><span class="dot completed"></span> 完成 <span class="dot under_construction"></span> 施工中 <span class="dot design"></span> 設計中・設計完了 <span class="dot no_status"></span> 記載なし <span class="nowrap"><span class="dot approx"></span> 破線は詳細な位置不明</span></p>
+        <div class="table-frame" role="region" aria-label="地区一覧" tabindex="0">
+          <table id="district-table">
+            <caption class="sr-only">災害公営住宅の整備予定地区一覧</caption>
+            <thead><tr>
+              <th scope="col">市町・地区</th><th scope="col">建て方・構造</th><th scope="col" class="number">計画戸数</th>
+              <th scope="col">工事完了見込み</th><th scope="col">入居開始見込み</th><th scope="col">備考</th><th scope="col">位置</th>
+            </tr></thead>
+            <tbody id="district-rows"></tbody>
+          </table>
+        </div>
+        <p class="note">地区名は石川県の工程表の表記です。見込み時期は工程表の表記（和暦。R9年度＝2027年度）のままです。</p>
+      </section>
+
+      <section id="summary" aria-labelledby="summary-title">
+        <h2 id="summary-title">市町別集計</h2>
+        <div class="table-frame summary-frame" role="region" aria-label="市町別集計表" tabindex="0">
+          <table>
+            <caption class="sr-only">市町別の地区数・計画戸数（進捗状況別）</caption>
+            <thead><tr>
+              <th scope="col">市町</th><th scope="col" class="number">地区数</th><th scope="col" class="number">計画戸数</th>
+              <th scope="col" class="number">完成</th><th scope="col" class="number">施工中</th><th scope="col" class="number">設計中<br>・設計完了</th><th scope="col" class="number">記載なし</th>
+            </tr></thead>
+            <tbody id="summary-rows"></tbody>
+          </table>
+        </div>
+        <p class="note">進捗状況別の欄は「地区数（計画戸数）」です。</p>
+      </section>
+
+      <section id="sources" aria-labelledby="sources-title">
+        <h2 id="sources-title">出典・注記</h2>
+        <div class="source-grid">
+          <div>
+            <h3>資料・作成方法</h3>
+            <ul>
+              <li>石川県「復興公営住宅の整備に係る目標（工程表）」（市町ごと。各地区の「出典」から開けます）</li>
+              <li>各市町の災害公営住宅に関するウェブページ</li>
+              <li><a href="https://github.com/masumura-lab/drgis-2024-noto-peninsula-eq-disasterpublichousing#元のデータ出典資料">出典の一覧と作成方法（README）</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>注記</h3>
+            <ul>
+              <li>ポイントは整備予定地区の代表点です。破線の地点は敷地を特定できず、地区内のおよその位置に置いています。</li>
+              <li>計画戸数・建て方・構造・見込み時期は工程表の時点の計画で、今後変わることがあります。</li>
+              <li id="as-of-note">工程表の時点までの内容です。</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>データの作成・更新は作成者が行いました。アーカイブ形式への移行とこのページの作成にClaude（Anthropic）を使用しました。</p>
+      <p class="footer-links"><a href="https://masumura-lab.jp/dr_gis/">災害復興GISデータアーカイブ</a><a href="https://masumura-lab.jp/dr_gis/datasets/drgis-2024-noto-peninsula-eq-disasterpublichousing.html">データセットのページ</a><a href="https://github.com/masumura-lab/drgis-2024-noto-peninsula-eq-disasterpublichousing">GitHubリポジトリ</a></p>
+    </div>
+  </footer>
+  <noscript><p class="wrap">地図と一覧にはJavaScriptが必要です。CSV・GeoJSONは「データのダウンロード」欄のリンク先からダウンロードできます。</p></noscript>
+</body>
+</html>

@@ -1,0 +1,11 @@
+municipality,row_type,districts,planned_units,districts_completed,units_completed,districts_under_construction,units_under_construction,districts_design,units_design,districts_no_status,units_no_status,as_of
+七尾市,municipality,14,386,1,14,5,141,6,154,2,77,2026-10-31
+輪島市,municipality,17,980,0,0,2,217,15,763,0,0,2026-10-31
+珠洲市,municipality,33,736,0,0,1,10,11,196,21,530,2026-10-31
+羽咋市,municipality,1,70,1,70,0,0,0,0,0,0,2026-10-31
+志賀町,municipality,4,183,0,0,1,63,3,120,0,0,2026-10-31
+中能登町,municipality,1,20,0,0,1,20,0,0,0,0,2026-10-31
+穴水町,municipality,9,232,1,50,2,49,3,61,3,72,2026-10-31
+能登町,municipality,12,257,0,0,2,57,5,106,5,94,2026-10-31
+内灘町,municipality,6,130,0,0,1,60,5,70,0,0,2026-10-31
+合計,total,97,2994,3,134,15,617,48,1470,31,773,2026-10-31
