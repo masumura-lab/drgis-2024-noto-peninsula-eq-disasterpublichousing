@@ -1,0 +1,133 @@
+# 災害復興GISデータアーカイブ データセットのメタデータ
+# このファイルから、サイトの個別ページ・CITATION.cff・.zenodo.json・README の説明欄が自動生成されます。
+
+id: drgis-2024-noto-peninsula-eq-disasterpublichousing
+title:
+  ja: 令和6年能登半島地震の災害公営住宅の整備状況
+  en: Progress of public housing for disaster victims after the 2024 Noto Peninsula Earthquake
+description:
+  ja: |
+    令和6年能登半島地震で住まいを失った被災者のために石川県内の市町が整備する災害公営住宅（復興公営住宅）について、石川県が公表する市町ごとの「復興公営住宅の整備に係る目標（工程表）」と市町の資料をもとに、整備予定地区の位置・計画戸数・建て方・構造・進捗状況・工事完了と入居開始の見込みを整理したGISデータです。
+    9市町の97地区・計画2,994戸を収録しています（工程表の2026年10月31日時点の情報。完成3地区、施工中15地区）。
+    地区の位置、地区一覧、市町別集計の3つで構成します。これまでオンラインマップでの表示のみ行ってきたデータを、アーカイブの形式で初めて公開するものです。
+  en: |
+    Locations and attributes of the planned sites of public housing for disaster victims (disaster public housing) built by municipalities in Ishikawa Prefecture after the 2024 Noto Peninsula Earthquake: planned number of units, building type, structure, progress, and expected completion and move-in dates (97 sites, 2,994 planned units in 9 municipalities, as of 31 October 2026), compiled from the prefecture's construction schedules and municipal websites. Previously shown only on online maps; first released as data here.
+event: 2024-noto-peninsula-eq
+regions: [七尾市, 輪島市, 珠洲市, 羽咋市, 志賀町, 中能登町, 穴水町, 能登町, 内灘町]
+period: "2024-"
+version: 1.0.0
+release_date: "2026-12-13"
+
+creators:
+  - family_name: 益邑
+    given_name: 明伸
+    affiliation: 工学院大学
+  - family_name: 前山
+    given_name: 倫子
+contributors: []
+
+license: CC-BY-4.0
+citation_text: 「災害復興GISデータアーカイブ」
+
+sources:
+  - text: 石川県「復興公営住宅の整備に係る目標（工程表）」（市町ごと。2026年10月31日時点）
+    url: https://www.pref.ishikawa.lg.jp/kenju/documents/01wajima_koutei.pdf
+  - text: 各市町のウェブサイトの災害公営住宅（復興公営住宅）に関するページ・入居者の公募ページ（地区一覧の municipality_url・note に記載）
+method: |
+  - 石川県の「復興公営住宅の整備に係る目標（工程表）」に掲載された整備予定地区を、1地区1点としてGISデータ化した。
+  - 位置は、工程表の地区名・市町の資料・公募ページなどから敷地を推定した。敷地を特定できない地区は、地区内のおよその位置に置き、location_accuracy に「詳細な位置不明」と記した。
+  - 2025年5月にArcGIS Onlineで作成し、工程表の更新に合わせて更新した（2026年10月31日時点の工程表まで反映）。これまではオンラインマップでの表示のみで、データとしては提供していなかった。
+  - アーカイブへの移行時に、列名を英語にそろえ、ArcGIS の内部項目（GlobalID・作成者・編集日時など）を除き、旧データの FID を地区ID（PH001 など）に使った（欠番は旧データの時点で削除済みの地区）。
+  - データの作成・更新は作成者（益邑明伸・前山倫子）が行った。アーカイブ形式への移行には Claude（Anthropic）を使用し、作成者が確認した。
+
+accuracy: |
+  - 点・緯度経度は整備予定地区の代表点であり、敷地の範囲や建物の位置を示すものではない。location_accuracy が「詳細な位置不明」の11地区は、地区内のおよその位置である。
+  - 計画戸数・建て方・構造・進捗状況・見込み時期は、工程表の時点の計画であり、今後変わりうる。
+  - 進捗状況（status）が空欄の地区は、工程表に進捗の記載がない地区（31地区）。
+  - 工事完了見込み・入居開始見込みは工程表の表記（和暦。R9年度 = 2027年度）のまま収録した。
+  - 事業主体（developer）は確認中の項目で、空欄の地区（54地区）がある。七尾市の「事業者」は工程表の表記による。
+  - 石川県の工程表の2026年10月31日時点の情報まで反映している。
+
+crs: 6668                       # JGD2011（地理座標）
+
+files:
+  - id: publichousing_points
+    path: data/publichousing.geojson
+    title: 地区の位置
+    geometry_type: Point
+
+attributes:
+  - {name: housing_id, type: string, description: 地区ID（PH＋旧データのFID。地区一覧の housing_id と結合できる）}
+  - {name: district, type: string, description: 地区名（工程表の表記）}
+  - {name: estate_name, type: string, description: 団地名（市町の資料等で確認できたもの）}
+  - {name: municipality, type: string, description: 所在地の市町}
+  - {name: plan_no, type: integer, description: 工程表での市町内の地区番号}
+  - {name: planned_units, type: integer, description: 計画戸数, unit: 戸}
+  - {name: building_type, type: string, description: 建て方（共同住宅 / 長屋 / 戸建て / 木造転用 など。工程表の表記）}
+  - {name: status, type: string, description: 進捗状況（完成 / 施工中 / 設計完了 / 実施設計中 / 基本・実施設計中。空欄は工程表に記載なし）}
+  - {name: completion_expected, type: string, description: 工事完了見込み（工程表の表記。和暦）}
+  - {name: move_in_expected, type: string, description: 入居開始見込み（工程表の表記。和暦）}
+  - {name: location_accuracy, type: string, description: 位置の精度（敷地を特定できない地区は「詳細な位置不明」、特定できた地区は空欄）}
+  - {name: event, type: string, description: 災害コード（アーカイブ共通。2024-noto-peninsula-eq）}
+  - {name: disaster_name, type: string, description: 災害名}
+  - {name: prefecture, type: string, description: 都道府県}
+  - {name: as_of, type: date, description: 出典（工程表）の情報の時点}
+  - {name: map_url, type: url, description: 地理院地図で位置を表示するURL}
+
+tables:
+  - id: publichousing
+    path: data/publichousing.csv
+    title: 地区一覧
+    description: 1行が1地区
+    key: [housing_id]
+    lat_column: lat
+    lon_column: lon
+    columns:
+      - {name: housing_id, type: string, description: 地区ID（PH＋旧データのFID）。publichousing.geojson（地区の位置）と結合できる}
+      - {name: event, type: string, description: 災害コード（アーカイブ共通。2024-noto-peninsula-eq）}
+      - {name: disaster_name, type: string, description: 災害名}
+      - {name: prefecture, type: string, description: 都道府県}
+      - {name: municipality, type: string, description: 所在地の市町}
+      - {name: plan_no, type: integer, description: 工程表での市町内の地区番号}
+      - {name: district, type: string, description: 地区名（工程表の表記）}
+      - {name: estate_name, type: string, description: 団地名（市町の資料等で確認できたもの）}
+      - {name: developer, type: string, description: 事業主体（市町 / 事業者。確認中の項目で、空欄の地区がある）}
+      - {name: planned_units, type: integer, description: 計画戸数, unit: 戸}
+      - {name: building_type, type: string, description: 建て方（共同住宅 / 長屋 / ２戸１長屋 / 戸建て / 木造転用 / 未定。工程表の表記）}
+      - {name: structure, type: string, description: 構造・階数（例 木造平屋、S造3階。工程表の表記）}
+      - {name: status, type: string, description: 進捗状況（完成 / 施工中 / 設計完了 / 実施設計中 / 基本・実施設計中。空欄は工程表に記載なし）}
+      - {name: completion_expected, type: string, description: 工事完了見込み（工程表の表記。和暦。（予定）の付かないものは完了または確定した時期）}
+      - {name: move_in_expected, type: string, description: 入居開始見込み（工程表の表記。和暦）}
+      - {name: location_accuracy, type: string, description: 位置の精度（敷地を特定できない地区は「詳細な位置不明」、特定できた地区は空欄）}
+      - {name: note, type: string, description: 備考（立地の補足、入居者の公募ページのURLなど）}
+      - {name: lat, type: number, description: 緯度（JGD2011、十進度）}
+      - {name: lon, type: number, description: 経度（JGD2011、十進度）}
+      - {name: as_of, type: date, description: 出典（工程表）の情報の時点}
+      - {name: source_url, type: url, description: 出典（石川県の工程表のPDF）}
+      - {name: municipality_url, type: url, description: 市町の災害公営住宅に関するウェブページ}
+      - {name: map_url, type: url, description: 地理院地図で位置を表示するURL}
+  - id: municipality_summary
+    path: data/municipality-summary.csv
+    title: 市町別集計
+    key: [municipality]
+    columns:
+      - {name: municipality, type: string, description: 市町または合計}
+      - {name: row_type, type: string, description: 行の種類（municipality / total）}
+      - {name: districts, type: integer, description: 地区数}
+      - {name: planned_units, type: integer, description: 計画戸数, unit: 戸}
+      - {name: districts_completed, type: integer, description: 地区数（完成）}
+      - {name: units_completed, type: integer, description: 計画戸数（完成）, unit: 戸}
+      - {name: districts_under_construction, type: integer, description: 地区数（施工中）}
+      - {name: units_under_construction, type: integer, description: 計画戸数（施工中）, unit: 戸}
+      - {name: districts_design, type: integer, description: 地区数（設計中・設計完了。基本・実施設計中 / 実施設計中 / 設計完了）}
+      - {name: units_design, type: integer, description: 計画戸数（設計中・設計完了）, unit: 戸}
+      - {name: districts_no_status, type: integer, description: 地区数（進捗状況の記載なし）}
+      - {name: units_no_status, type: integer, description: 計画戸数（進捗状況の記載なし）, unit: 戸}
+      - {name: as_of, type: date, description: 出典（工程表）の情報の時点}
+
+extra_assets: []
+related_maps:
+  - title: 令和6年能登半島地震 災害公営住宅（ダッシュボード）
+    url: https://masumura-lab.jp/dr_gis/dashboards/2024noto-publichousing/
+related_publications: []
+keywords: [令和6年能登半島地震, 災害公営住宅, 復興公営住宅, 住宅再建, 災害復興, 石川県, GIS]

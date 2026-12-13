@@ -1,0 +1,29 @@
+# このファイルは metadata.yml から自動生成されます。直接編集しないでください。
+cff-version: 1.2.0
+message: このデータを利用する場合は、以下のとおり引用してください。
+type: dataset
+title: 令和6年能登半島地震の災害公営住宅の整備状況
+abstract: '令和6年能登半島地震で住まいを失った被災者のために石川県内の市町が整備する災害公営住宅（復興公営住宅）について、石川県が公表する市町ごとの「復興公営住宅の整備に係る目標（工程表）」と市町の資料をもとに、整備予定地区の位置・計画戸数・建て方・構造・進捗状況・工事完了と入居開始の見込みを整理したGISデータです。
+
+  9市町の97地区・計画2,994戸を収録しています（工程表の2026年10月31日時点の情報。完成3地区、施工中15地区）。
+
+  地区の位置、地区一覧、市町別集計の3つで構成します。これまでオンラインマップでの表示のみ行ってきたデータを、アーカイブの形式で初めて公開するものです。'
+authors:
+- family-names: 益邑
+  given-names: 明伸
+  affiliation: 工学院大学
+- family-names: 前山
+  given-names: 倫子
+version: 1.0.0
+date-released: '2026-12-13'
+license: CC-BY-4.0
+keywords:
+- 令和6年能登半島地震
+- 災害公営住宅
+- 復興公営住宅
+- 住宅再建
+- 災害復興
+- 石川県
+- GIS
+url: https://masumura-lab.jp/dr_gis/datasets/drgis-2024-noto-peninsula-eq-disasterpublichousing/
+repository-code: https://github.com/masumura-lab/drgis-2024-noto-peninsula-eq-disasterpublichousing

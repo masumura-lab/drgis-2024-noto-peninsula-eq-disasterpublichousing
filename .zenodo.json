@@ -1,0 +1,37 @@
+{
+  "upload_type": "dataset",
+  "title": "令和6年能登半島地震の災害公営住宅の整備状況 / Progress of public housing for disaster victims after the 2024 Noto Peninsula Earthquake",
+  "description": "<p>令和6年能登半島地震で住まいを失った被災者のために石川県内の市町が整備する災害公営住宅（復興公営住宅）について、石川県が公表する市町ごとの「復興公営住宅の整備に係る目標（工程表）」と市町の資料をもとに、整備予定地区の位置・計画戸数・建て方・構造・進捗状況・工事完了と入居開始の見込みを整理したGISデータです。</p><p>9市町の97地区・計画2,994戸を収録しています（工程表の2026年10月31日時点の情報。完成3地区、施工中15地区）。</p><p>地区の位置、地区一覧、市町別集計の3つで構成します。これまでオンラインマップでの表示のみ行ってきたデータを、アーカイブの形式で初めて公開するものです。</p><p>Locations and attributes of the planned sites of public housing for disaster victims (disaster public housing) built by municipalities in Ishikawa Prefecture after the 2024 Noto Peninsula Earthquake: planned number of units, building type, structure, progress, and expected completion and move-in dates (97 sites, 2,994 planned units in 9 municipalities, as of 31 October 2026), compiled from the prefecture's construction schedules and municipal websites. Previously shown only on online maps; first released as data here.</p><h4>出典資料 / Sources</h4><ul><li>石川県「復興公営住宅の整備に係る目標（工程表）」（市町ごと。2026年10月31日時点）</li><li>各市町のウェブサイトの災害公営住宅（復興公営住宅）に関するページ・入居者の公募ページ（地区一覧の municipality_url・note に記載）</li></ul>",
+  "creators": [
+    {
+      "name": "益邑, 明伸",
+      "affiliation": "工学院大学"
+    },
+    {
+      "name": "前山, 倫子"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "令和6年能登半島地震",
+    "災害公営住宅",
+    "復興公営住宅",
+    "住宅再建",
+    "災害復興",
+    "石川県",
+    "GIS"
+  ],
+  "language": "jpn",
+  "communities": [
+    {
+      "identifier": "drgis-archive"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://masumura-lab.jp/dr_gis/datasets/drgis-2024-noto-peninsula-eq-disasterpublichousing/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    }
+  ]
+}

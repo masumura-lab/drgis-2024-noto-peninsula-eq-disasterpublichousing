@@ -1,0 +1,17 @@
+name: drgis
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  release:
+    types: [published]
+
+jobs:
+  dataset:
+    uses: masumura-lab/drgis-workflows/.github/workflows/dataset.yml@main  # v1 タグ作成後は @v1
+    permissions:
+      contents: write
+    with:
+      auto_release: true   # main へのマージで version が上がっていれば自動でリリース（Zenodo にも新しい版）
+    secrets: inherit
